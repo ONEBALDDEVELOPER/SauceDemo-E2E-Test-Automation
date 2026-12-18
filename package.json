@@ -1,0 +1,21 @@
+{
+  "name": "saucedemo-e2e-test-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ONEBALDDEVELOPER/SauceDemo-E2E-Test-Automation.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ONEBALDDEVELOPER/SauceDemo-E2E-Test-Automation/issues"
+  },
+  "homepage": "https://github.com/ONEBALDDEVELOPER/SauceDemo-E2E-Test-Automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
